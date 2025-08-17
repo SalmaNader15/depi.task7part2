@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.task2{
+    
+    width: 100px;
+    height: 100px;
+    background-color: black;
+    animation-name: scaling;
+    animation-duration: 2s;
+}
+@keyframes scaling {
+    from{
+        background-color: blue;
+    }
+    to{
+        scale: 2;
+        background-color: red;
+        }
+}
